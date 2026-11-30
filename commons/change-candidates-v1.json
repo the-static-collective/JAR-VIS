@@ -1,7 +1,7 @@
 {
   "schema": "static-collective/change-candidates-v1",
   "authority": "NONE",
-  "scannedAt": "2026-11-29T20:42:59.500Z",
+  "scannedAt": "2026-11-30T08:44:33.496Z",
   "monitoredRepos": [
     "webZ",
     "reLATTE",
@@ -17,6 +17,36 @@
   ],
   "disclosure": "Automatically generated source-diff CANDIDATES, not reviewed claims, canon, releases, deployments, partnerships or completed acts. No automatic admission is possible.",
   "candidates": [
+    {
+      "id": "DIFF-EAB2CED6E32C5E67FD98",
+      "repo": "GHoT",
+      "ref": "main",
+      "from": "0cedefb76f830a90d4f1331ff5b5fc99a827fd04",
+      "to": "86ade3fd31f0c96ef6fe42cf6537c5fe8ca59408",
+      "observedAt": "2026-11-30T08:44:33.496Z",
+      "compareUrl": "https://github.com/the-static-collective/GHoT/compare/0cedefb76f830a90d4f1331ff5b5fc99a827fd04...86ade3fd31f0c96ef6fe42cf6537c5fe8ca59408",
+      "admission": "NOT_ADMITTED",
+      "authority": "NONE",
+      "nextCheck": "Open the exact GitHub comparison. Check behavior, tests, deployment and independent owner approval separately; do not infer partners or completed work.",
+      "disclosure": "Candidate from public GitHub compare metadata; filenames are not verified implemented features or field outcomes.",
+      "state": "PENDING_REVIEW",
+      "reason": "NONE",
+      "totalFiles": 1,
+      "categoryCounts": {
+        "TESTS": 0,
+        "DOCUMENTATION": 1,
+        "CONFIGURATION": 0,
+        "SOURCE_CODE": 0,
+        "OTHER": 0
+      },
+      "files": [
+        {
+          "path": "CONTINUE.md",
+          "status": "modified",
+          "category": "DOCUMENTATION"
+        }
+      ]
+    },
     {
       "id": "DIFF-B4FDED1DBB480CC27D5E",
       "repo": "GRAFT",
