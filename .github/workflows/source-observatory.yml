@@ -1,35 +1,13 @@
-name: Public source observatory (pointer-only)
+name: source-observatory (retired from Actions)
+# 2026-12-18: Retired after GitHub Actions acceptable-use review.
+# Previous implementation remains in Git history at blob bd0fb89a147e8b2e5b7b3018d0fcc6743ae7c512.
+# Operational automation must run on appropriate separately hosted infrastructure.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "23 */6 * * *"
-permissions:
-  contents: write
-concurrency:
-  group: jarvis-source-observatory
-  cancel-in-progress: false
+permissions: {}
 jobs:
-  observe:
+  retired:
+    if: ${{ false }}
     runs-on: ubuntu-latest
-    timeout-minutes: 8
     steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: true
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - name: Test the distinction between source pointers and real consequences
-        run: node --test test/source-observations.test.mjs test/change-candidates.test.mjs
-      - name: Read public repository refs without importing instructions or private data
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node tools/sync-source-observations.mjs
-      - name: Commit bounded observed snapshot
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add commons/source-observations-v1.json commons/change-candidates-v1.json
-          if git diff --cached --quiet; then echo "No new snapshot"; exit 0; fi
-          git commit -m "chore(observatory): record public ref observations [skip ci]"
-          git push origin HEAD:main
+      - run: echo 'Retired; no operational automation runs here.'
